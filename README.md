@@ -21,10 +21,15 @@ dot checkout
 
 # What's included
 - Neovim configuration
+    - mapped 'jj' to Esc (you still need an Esc key cuz this doesn't work in COMMAND mode)
 - Tmux configuration
+    - Removed Ctrl-t for a pop-up window that Rad Lecture had; just didn't use it very much
 - Karabiner-Elements configuration
-    - used to remap Caps Lock to Escape
+    - swapped Caps Lock and Escape
+    - swapped the fn/Globe key with Control
 - keycastr: used to show keystrokes on screen during screencasts
+- WezTerm configuration
+- herdr configuration
 
 Note: You will need to install nerdfonts on your system and terminal (eg, iTerm, ghostty, alacritty, etc)
 
@@ -32,3 +37,4 @@ Note: You will need to install nerdfonts on your system and terminal (eg, iTerm,
 
 1. [MrJakob's Playlist on Neovim Setup](https://www.youtube.com/playlist?list=PLy68GuC77sURrnMNi2XR1h58m674KOvLG)
 2. [The Rad Lectures](https://www.youtube.com/watch?v=cdAMq2KcF4w)
+3. [Kun Chen Agentic Setup](https://github.com/kunchenguid/dotfiles)

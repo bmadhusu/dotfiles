@@ -1,0 +1,15 @@
+add_newline = false
+format = "$custom$directory$git_branch$git_status$cmd_duration$line_break$character"
+
+[custom.machine_name]
+command = "scutil --get LocalHostName"
+when = "true"
+format = "[$output](bold green) "
+
+[character]
+success_symbol = "[❯](purple)"
+error_symbol = "[❯](red)"
+
+
+[cmd_duration]
+format = "[$duration]($style) "

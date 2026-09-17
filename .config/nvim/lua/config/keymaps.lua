@@ -13,6 +13,9 @@ vim.keymap.set("n", "<leader>bp", "<Cmd>bprevious<CR>", { desc = "Previous buffe
 -- vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Move to top window" })
 -- vim.keymap.set("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
 
+-- Remap Esc to jj
+vim.keymap.set("i", "jj", "<Esc>", { desc = "Remapped Esc" })
+
 -- Splitting & Resizing
 vim.keymap.set("n", "<leader>sv", "<Cmd>vsplit<CR>", { desc = "Split window vertically" })
 vim.keymap.set("n", "<leader>sh", "<Cmd>split<CR>", { desc = "Split window horizontally" })
@@ -27,3 +30,9 @@ vim.keymap.set("v", ">", ">gv", { desc = "Indent right and reselect" })
 
 -- Better J behavior
 vim.keymap.set("n", "J", "mzJ`z", { desc = "Join lines and keep cursor position" })
+
+-- select all
+vim.keymap.set("n", "<C-a>", "ggVG", { desc = "Select All" })
+
+-- pasting over a selection no longer clobbers your clipboard
+vim.cmd([[ xnoremap <expr> p 'pgv"'.v:register.'y' ]])
